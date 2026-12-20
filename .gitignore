@@ -1,0 +1,10 @@
+# files_shared is a local runtime directory. Do not publish its contents.
+files_shared/*
+!files_shared/.gitkeep
+!files_shared/.gitignore
+
+# Local archives and private notes
+*.apk
+*.zip
+*VPN*
+runtime/
